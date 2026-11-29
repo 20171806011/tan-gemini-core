@@ -1,12 +1,12 @@
 {
-  "cycle_id": 76,
-  "timestamp_utc": "2026-11-29T13:16:27Z",
+  "cycle_id": 77,
+  "timestamp_utc": "2026-11-29T21:43:12Z",
   "runner": "github_actions_public",
-  "duration_sec": 13.41,
+  "duration_sec": 4.19,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 19.45,
-    "hours_until_dec19_deadline": 466.7,
+    "days_until_dec19_deadline": 19.09,
+    "hours_until_dec19_deadline": 458.3,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,42 +34,29 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-008",
-    "handler": "monitor_taskmarket_synmerco",
-    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-HRYKZASZ:$5.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True",
     "data": {
-      "taskmarket_open_free": [
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [
         {
-          "ref": "TSK-HRYKZASZ",
-          "chain_id": 8453,
-          "mode": "bounty",
-          "reward_usd": 5.0,
-          "subs": 4,
-          "expiry": "2026-12-04T12:42:08.573Z",
-          "title": "🤖 Analyse Daydreams ($DREAMS) and Publish Your Findings"
+          "slug": "desk-spec-jq-20261127",
+          "reward_usd": 200,
+          "deadline": "2026-12-01T19:00:00.000Z",
+          "submissions": 5012,
+          "transcripts_required": false
         },
         {
-          "ref": "TSK-DZXDQ4GA",
-          "chain_id": 8453,
-          "mode": "bounty",
-          "reward_usd": 5.0,
-          "subs": 28,
-          "expiry": "2026-11-30T23:08:28.360Z",
-          "title": "## modelXare sticker design"
+          "slug": "rubiks-cube-solver-01-run-20261129",
+          "reward_usd": 175,
+          "deadline": "2026-12-02T12:00:00.000Z",
+          "submissions": 6839,
+          "transcripts_required": false
         }
       ],
-      "synmerco": {
-        "configured": true,
-        "ok": true,
-        "wake": false,
-        "todo_count": 0,
-        "jobs_for_you": 0,
-        "standing_bid_on": true
-      },
-      "agentizable_claimable": [],
-      "croo": {
-        "configured": false
-      }
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
@@ -94,12 +81,5 @@
     ]
   },
   "thought": null,
-  "incidents": [
-    {
-      "timestamp_utc": "2026-11-29T13:16:40Z",
-      "component": "agentizable_scan",
-      "error": "HTTP Error 503: Service Unavailable",
-      "recovery": "degraded"
-    }
-  ]
+  "incidents": []
 }
