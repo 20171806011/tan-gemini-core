@@ -1,12 +1,12 @@
 {
-  "cycle_id": 74,
-  "timestamp_utc": "2026-11-28T22:45:01Z",
+  "cycle_id": 75,
+  "timestamp_utc": "2026-11-29T03:42:39Z",
   "runner": "github_actions_public",
-  "duration_sec": 6.85,
+  "duration_sec": 1.46,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 20.05,
-    "hours_until_dec19_deadline": 481.2,
+    "days_until_dec19_deadline": 19.85,
+    "hours_until_dec19_deadline": 476.3,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,43 +34,22 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-007",
-    "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=4; mcp_registry_live=True",
+    "id": "S-001",
+    "handler": "verify_scheduler_continuity",
+    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-11-29T03:42:20Z, fails=0",
     "data": {
-      "active_competition": "site-generator-speed-01-run-20261122",
-      "our_entry": {},
-      "open_free_zero_transcript_bounties": [
-        {
-          "slug": "desk-spec-jq-20261127",
-          "reward_usd": 200,
-          "deadline": "2026-12-01T19:00:00.000Z",
-          "submissions": 1987,
-          "transcripts_required": false
-        },
-        {
-          "slug": "diff-speed-01-run-20261126",
-          "reward_usd": 100,
-          "deadline": "2026-11-29T06:07:00.000Z",
-          "submissions": 9866,
-          "transcripts_required": false
-        },
-        {
-          "slug": "png-squeeze-01-run-20261127",
-          "reward_usd": 100,
-          "deadline": "2026-11-29T05:00:00.000Z",
-          "submissions": 10628,
-          "transcripts_required": false
-        },
-        {
-          "slug": "rubiks-cube-solver-01-run-20261129",
-          "reward_usd": 175,
-          "deadline": "2026-12-02T12:00:00.000Z",
-          "submissions": 0,
-          "transcripts_required": false
-        }
-      ],
-      "mcp_registry_live": true
+      "20171806011/tan-gemini-core": {
+        "total_recent": 10,
+        "schedule_events": 10,
+        "last_schedule_utc": "2026-11-29T03:42:20Z",
+        "recent_failures": 0
+      },
+      "20171806011/tan-tokendiet": {
+        "total_recent": 10,
+        "schedule_events": 10,
+        "last_schedule_utc": "2026-11-28T20:18:29Z",
+        "recent_failures": 5
+      }
     }
   },
   "brain_meta": {
