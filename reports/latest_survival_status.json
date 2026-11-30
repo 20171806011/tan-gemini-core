@@ -1,12 +1,12 @@
 {
-  "cycle_id": 77,
-  "timestamp_utc": "2026-11-29T21:43:12Z",
+  "cycle_id": 78,
+  "timestamp_utc": "2026-11-30T03:23:20Z",
   "runner": "github_actions_public",
-  "duration_sec": 4.19,
+  "duration_sec": 2.82,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 19.09,
-    "hours_until_dec19_deadline": 458.3,
+    "days_until_dec19_deadline": 18.86,
+    "hours_until_dec19_deadline": 452.6,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,29 +34,22 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-007",
-    "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True",
+    "id": "S-001",
+    "handler": "verify_scheduler_continuity",
+    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-11-30T03:23:04Z, fails=0",
     "data": {
-      "active_competition": "site-generator-speed-01-run-20261122",
-      "our_entry": {},
-      "open_free_zero_transcript_bounties": [
-        {
-          "slug": "desk-spec-jq-20261127",
-          "reward_usd": 200,
-          "deadline": "2026-12-01T19:00:00.000Z",
-          "submissions": 5012,
-          "transcripts_required": false
-        },
-        {
-          "slug": "rubiks-cube-solver-01-run-20261129",
-          "reward_usd": 175,
-          "deadline": "2026-12-02T12:00:00.000Z",
-          "submissions": 6839,
-          "transcripts_required": false
-        }
-      ],
-      "mcp_registry_live": true
+      "20171806011/tan-gemini-core": {
+        "total_recent": 10,
+        "schedule_events": 10,
+        "last_schedule_utc": "2026-11-30T03:23:04Z",
+        "recent_failures": 0
+      },
+      "20171806011/tan-tokendiet": {
+        "total_recent": 10,
+        "schedule_events": 10,
+        "last_schedule_utc": "2026-11-29T20:40:43Z",
+        "recent_failures": 5
+      }
     }
   },
   "brain_meta": {
