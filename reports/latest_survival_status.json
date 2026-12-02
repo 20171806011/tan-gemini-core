@@ -1,12 +1,12 @@
 {
-  "cycle_id": 80,
-  "timestamp_utc": "2026-12-01T06:47:17Z",
+  "cycle_id": 81,
+  "timestamp_utc": "2026-12-02T04:21:54Z",
   "runner": "github_actions_public",
-  "duration_sec": 9.79,
+  "duration_sec": 7.13,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 17.72,
-    "hours_until_dec19_deadline": 425.2,
+    "days_until_dec19_deadline": 16.82,
+    "hours_until_dec19_deadline": 403.6,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -42,17 +42,17 @@
       "our_entry": {},
       "open_free_zero_transcript_bounties": [
         {
-          "slug": "desk-spec-jq-20261127",
-          "reward_usd": 200,
-          "deadline": "2026-12-01T19:00:00.000Z",
-          "submissions": 6041,
-          "transcripts_required": false
-        },
-        {
           "slug": "rubiks-cube-solver-01-run-20261129",
           "reward_usd": 175,
           "deadline": "2026-12-02T12:00:00.000Z",
-          "submissions": 13181,
+          "submissions": 18548,
+          "transcripts_required": false
+        },
+        {
+          "slug": "nonogram-solver-01-run-20261202",
+          "reward_usd": 150,
+          "deadline": "2026-12-04T12:00:00.000Z",
+          "submissions": 0,
           "transcripts_required": false
         }
       ],
