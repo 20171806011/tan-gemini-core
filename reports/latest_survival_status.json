@@ -1,12 +1,12 @@
 {
-  "cycle_id": 81,
-  "timestamp_utc": "2026-12-02T04:21:54Z",
+  "cycle_id": 82,
+  "timestamp_utc": "2026-12-03T04:54:14Z",
   "runner": "github_actions_public",
-  "duration_sec": 7.13,
+  "duration_sec": 7.38,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 16.82,
-    "hours_until_dec19_deadline": 403.6,
+    "days_until_dec19_deadline": 15.8,
+    "hours_until_dec19_deadline": 379.1,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -36,23 +36,16 @@
   "executed_task": {
     "id": "S-007",
     "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=1; mcp_registry_live=True",
     "data": {
       "active_competition": "site-generator-speed-01-run-20261122",
       "our_entry": {},
       "open_free_zero_transcript_bounties": [
         {
-          "slug": "rubiks-cube-solver-01-run-20261129",
-          "reward_usd": 175,
-          "deadline": "2026-12-02T12:00:00.000Z",
-          "submissions": 18548,
-          "transcripts_required": false
-        },
-        {
           "slug": "nonogram-solver-01-run-20261202",
           "reward_usd": 150,
           "deadline": "2026-12-04T12:00:00.000Z",
-          "submissions": 0,
+          "submissions": 10914,
           "transcripts_required": false
         }
       ],

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "last_updated_utc": "2026-12-02T04:21:54Z",
+  "last_updated_utc": "2026-12-03T04:54:14Z",
   "tasks": [
     {
       "id": "S-007",
@@ -9,10 +9,10 @@
       "priority": 100,
       "cooldown_minutes": 25,
       "status": "queued",
-      "run_count": 27,
-      "last_run_utc": "2026-12-02T04:21:54Z",
+      "run_count": 28,
+      "last_run_utc": "2026-12-03T04:54:14Z",
       "claimed_by_cycle": null,
-      "last_summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True"
+      "last_summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=1; mcp_registry_live=True"
     },
     {
       "id": "S-008",
