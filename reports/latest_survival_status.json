@@ -1,12 +1,12 @@
 {
-  "cycle_id": 82,
-  "timestamp_utc": "2026-12-03T04:54:14Z",
+  "cycle_id": 83,
+  "timestamp_utc": "2026-12-04T05:53:10Z",
   "runner": "github_actions_public",
-  "duration_sec": 7.38,
+  "duration_sec": 9.03,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 15.8,
-    "hours_until_dec19_deadline": 379.1,
+    "days_until_dec19_deadline": 14.75,
+    "hours_until_dec19_deadline": 354.1,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -45,7 +45,7 @@
           "slug": "nonogram-solver-01-run-20261202",
           "reward_usd": 150,
           "deadline": "2026-12-04T12:00:00.000Z",
-          "submissions": 10914,
+          "submissions": 21365,
           "transcripts_required": false
         }
       ],
