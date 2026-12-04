@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "last_updated_utc": "2026-12-04T05:53:10Z",
+  "last_updated_utc": "2026-12-04T14:43:14Z",
   "tasks": [
     {
       "id": "S-007",
@@ -21,10 +21,10 @@
       "priority": 99,
       "cooldown_minutes": 25,
       "status": "queued",
-      "run_count": 22,
-      "last_run_utc": "2026-11-29T13:16:27Z",
+      "run_count": 23,
+      "last_run_utc": "2026-12-04T14:43:14Z",
       "claimed_by_cycle": null,
-      "last_summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-HRYKZASZ:$5.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0"
+      "last_summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=0; Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0"
     },
     {
       "id": "S-001",

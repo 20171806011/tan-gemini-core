@@ -1,12 +1,12 @@
 {
-  "cycle_id": 83,
-  "timestamp_utc": "2026-12-04T05:53:10Z",
+  "cycle_id": 84,
+  "timestamp_utc": "2026-12-04T14:43:14Z",
   "runner": "github_actions_public",
-  "duration_sec": 9.03,
+  "duration_sec": 9.05,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 14.75,
-    "hours_until_dec19_deadline": 354.1,
+    "days_until_dec19_deadline": 14.39,
+    "hours_until_dec19_deadline": 345.3,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,22 +34,23 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-007",
-    "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=1; mcp_registry_live=True",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=0; Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "active_competition": "site-generator-speed-01-run-20261122",
-      "our_entry": {},
-      "open_free_zero_transcript_bounties": [
-        {
-          "slug": "nonogram-solver-01-run-20261202",
-          "reward_usd": 150,
-          "deadline": "2026-12-04T12:00:00.000Z",
-          "submissions": 21365,
-          "transcripts_required": false
-        }
-      ],
-      "mcp_registry_live": true
+      "taskmarket_open_free": [],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": true,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
+      },
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
+      }
     }
   },
   "brain_meta": {
