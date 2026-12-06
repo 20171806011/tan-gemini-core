@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "last_updated_utc": "2026-12-05T22:16:23Z",
+  "last_updated_utc": "2026-12-06T03:54:33Z",
   "tasks": [
     {
       "id": "S-007",
@@ -33,10 +33,10 @@
       "priority": 98,
       "cooldown_minutes": 55,
       "status": "queued",
-      "run_count": 17,
-      "last_run_utc": "2026-12-05T04:17:04Z",
+      "run_count": 18,
+      "last_run_utc": "2026-12-06T03:54:33Z",
       "claimed_by_cycle": null,
-      "last_summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-05T04:16:49Z, fails=0"
+      "last_summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-06T03:54:18Z, fails=0"
     },
     {
       "id": "S-002",
