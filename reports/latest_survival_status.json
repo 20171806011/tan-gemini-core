@@ -1,12 +1,12 @@
 {
-  "cycle_id": 93,
-  "timestamp_utc": "2026-12-07T15:07:52Z",
+  "cycle_id": 94,
+  "timestamp_utc": "2026-12-08T04:20:49Z",
   "runner": "github_actions_public",
-  "duration_sec": 11.42,
+  "duration_sec": 5.0,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 11.37,
-    "hours_until_dec19_deadline": 272.9,
+    "days_until_dec19_deadline": 10.82,
+    "hours_until_dec19_deadline": 259.7,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,42 +34,14 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-008",
-    "handler": "monitor_taskmarket_synmerco",
-    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-RQ9GNBQC:$5.0); Synmerco hb_ok=True wake=True todo=0 jobs=1; Agentizable claimable=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=0; mcp_registry_live=True",
     "data": {
-      "taskmarket_open_free": [
-        {
-          "ref": "TSK-RQ9GNBQC",
-          "chain_id": 8453,
-          "mode": "bounty",
-          "reward_usd": 5.0,
-          "subs": 17,
-          "expiry": "2026-12-11T20:27:03.000Z",
-          "title": "⚔️ Kintara Revisited: What Has Changed for $KINS? Analyse and Publish Your Findings"
-        },
-        {
-          "ref": "TSK-JYNW5WGS",
-          "chain_id": 4217,
-          "mode": "bounty",
-          "reward_usd": 0.5,
-          "subs": 29,
-          "expiry": "2026-12-10T10:04:15.000Z",
-          "title": "Write your page for the Offhand Almanac"
-        }
-      ],
-      "synmerco": {
-        "configured": true,
-        "ok": true,
-        "wake": true,
-        "todo_count": 0,
-        "jobs_for_you": 1,
-        "standing_bid_on": true
-      },
-      "agentizable_claimable": [],
-      "croo": {
-        "configured": false
-      }
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [],
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
