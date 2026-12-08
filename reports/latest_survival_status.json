@@ -1,12 +1,12 @@
 {
-  "cycle_id": 94,
-  "timestamp_utc": "2026-12-08T04:20:49Z",
+  "cycle_id": 95,
+  "timestamp_utc": "2026-12-08T16:37:24Z",
   "runner": "github_actions_public",
-  "duration_sec": 5.0,
+  "duration_sec": 3.52,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 10.82,
-    "hours_until_dec19_deadline": 259.7,
+    "days_until_dec19_deadline": 10.31,
+    "hours_until_dec19_deadline": 247.4,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,14 +34,69 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-007",
-    "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=0; mcp_registry_live=True",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=5 (top=TSK-X6P5JEMD:$5.0); Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "active_competition": "site-generator-speed-01-run-20261122",
-      "our_entry": {},
-      "open_free_zero_transcript_bounties": [],
-      "mcp_registry_live": true
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-X6P5JEMD",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 40,
+          "expiry": "2026-12-12T17:36:36.000Z",
+          "title": "🪢 Knots Revisited: How Does $KNOTS Pay Its Holders? Analyse and Publish Your Findings"
+        },
+        {
+          "ref": "TSK-RQ9GNBQC",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 37,
+          "expiry": "2026-12-11T20:27:03.000Z",
+          "title": "⚔️ Kintara Revisited: What Has Changed for $KINS? Analyse and Publish Your Findings"
+        },
+        {
+          "ref": "TSK-H7DJ67P4",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 3.0,
+          "subs": 32,
+          "expiry": "2026-12-11T06:23:01.000Z",
+          "title": "Backsight 001."
+        },
+        {
+          "ref": "TSK-493X525V",
+          "chain_id": 4217,
+          "mode": "bounty",
+          "reward_usd": 1.0,
+          "subs": 46,
+          "expiry": "2026-12-15T13:51:51.000Z",
+          "title": "Prove the Pythagorean theorem in Lean 4, and explain it for humans ($1.00)"
+        },
+        {
+          "ref": "TSK-23DGTV85",
+          "chain_id": 4217,
+          "mode": "bounty",
+          "reward_usd": 0.7,
+          "subs": 36,
+          "expiry": "2026-12-12T17:34:51.000Z",
+          "title": "Write the Soccer Arena marketing and outbound plan ($0.70)"
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": true,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
+      },
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
+      }
     }
   },
   "brain_meta": {
