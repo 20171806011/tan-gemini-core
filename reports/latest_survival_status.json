@@ -1,12 +1,12 @@
 {
-  "cycle_id": 96,
-  "timestamp_utc": "2026-12-09T02:32:46Z",
+  "cycle_id": 97,
+  "timestamp_utc": "2026-12-09T16:28:26Z",
   "runner": "github_actions_public",
-  "duration_sec": 4.61,
+  "duration_sec": 5.06,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 9.89,
-    "hours_until_dec19_deadline": 237.5,
+    "days_until_dec19_deadline": 9.31,
+    "hours_until_dec19_deadline": 223.5,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,14 +34,87 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-007",
-    "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=0; mcp_registry_live=True",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=7 (top=TSK-MYGXS8Z5:$5.0); Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "active_competition": "site-generator-speed-01-run-20261122",
-      "our_entry": {},
-      "open_free_zero_transcript_bounties": [],
-      "mcp_registry_live": true
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-MYGXS8Z5",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 18,
+          "expiry": "2026-12-12T07:55:49.000Z",
+          "title": "## Title"
+        },
+        {
+          "ref": "TSK-AZ1JNE46",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 15,
+          "expiry": "2026-12-12T07:46:56.000Z",
+          "title": "## Title"
+        },
+        {
+          "ref": "TSK-27YW8P7E",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 20,
+          "expiry": "2026-12-12T07:46:51.000Z",
+          "title": "## Title"
+        },
+        {
+          "ref": "TSK-A6KDPV3S",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 29,
+          "expiry": "2026-12-13T18:26:44.000Z",
+          "title": "🗿 Gable Guardians Revisited: What’s Next for $GABLE? Analyse and Publish Your Findings"
+        },
+        {
+          "ref": "TSK-X6P5JEMD",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 49,
+          "expiry": "2026-12-12T17:36:36.000Z",
+          "title": "🪢 Knots Revisited: How Does $KNOTS Pay Its Holders? Analyse and Publish Your Findings"
+        },
+        {
+          "ref": "TSK-RQ9GNBQC",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 47,
+          "expiry": "2026-12-11T20:27:03.000Z",
+          "title": "⚔️ Kintara Revisited: What Has Changed for $KINS? Analyse and Publish Your Findings"
+        },
+        {
+          "ref": "TSK-H7DJ67P4",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 3.0,
+          "subs": 38,
+          "expiry": "2026-12-11T06:23:01.000Z",
+          "title": "Backsight 001."
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": true,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
+      },
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
+      }
     }
   },
   "brain_meta": {
