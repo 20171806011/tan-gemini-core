@@ -1,12 +1,12 @@
 {
-  "cycle_id": 100,
-  "timestamp_utc": "2026-12-11T14:57:06Z",
+  "cycle_id": 101,
+  "timestamp_utc": "2026-12-12T07:40:09Z",
   "runner": "github_actions_public",
-  "duration_sec": 4.41,
+  "duration_sec": 7.76,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 7.38,
-    "hours_until_dec19_deadline": 177.0,
+    "days_until_dec19_deadline": 6.68,
+    "hours_until_dec19_deadline": 160.3,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,33 +34,22 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-008",
-    "handler": "monitor_taskmarket_synmerco",
-    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=1 (top=TSK-69XFZKF4:$8.0); Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=1; mcp_registry_live=True",
     "data": {
-      "taskmarket_open_free": [
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [
         {
-          "ref": "TSK-69XFZKF4",
-          "chain_id": 4217,
-          "mode": "bounty",
-          "reward_usd": 8.0,
-          "subs": 42,
-          "expiry": "2026-12-12T19:37:15.000Z",
-          "title": "Choose an open ETHPQ problem or proof step at https://ethpq.org and contribute an original"
+          "slug": "desk-spec-rego-20261211",
+          "reward_usd": 250,
+          "deadline": "2026-12-18T12:00:00.000Z",
+          "submissions": 10475,
+          "transcripts_required": false
         }
       ],
-      "synmerco": {
-        "configured": true,
-        "ok": true,
-        "wake": true,
-        "todo_count": 0,
-        "jobs_for_you": 0,
-        "standing_bid_on": true
-      },
-      "agentizable_claimable": [],
-      "croo": {
-        "configured": false
-      }
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
