@@ -1,12 +1,12 @@
 {
-  "cycle_id": 101,
-  "timestamp_utc": "2026-12-12T07:40:09Z",
+  "cycle_id": 102,
+  "timestamp_utc": "2026-12-13T00:00:05Z",
   "runner": "github_actions_public",
-  "duration_sec": 7.76,
+  "duration_sec": 6.74,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 6.68,
-    "hours_until_dec19_deadline": 160.3,
+    "days_until_dec19_deadline": 6.0,
+    "hours_until_dec19_deadline": 144.0,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -45,7 +45,7 @@
           "slug": "desk-spec-rego-20261211",
           "reward_usd": 250,
           "deadline": "2026-12-18T12:00:00.000Z",
-          "submissions": 10475,
+          "submissions": 11510,
           "transcripts_required": false
         }
       ],
