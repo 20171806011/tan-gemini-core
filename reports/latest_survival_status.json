@@ -1,12 +1,12 @@
 {
-  "cycle_id": 103,
-  "timestamp_utc": "2026-12-13T13:17:52Z",
+  "cycle_id": 104,
+  "timestamp_utc": "2026-12-14T05:00:10Z",
   "runner": "github_actions_public",
-  "duration_sec": 3.48,
+  "duration_sec": 8.8,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 5.45,
-    "hours_until_dec19_deadline": 130.7,
+    "days_until_dec19_deadline": 4.79,
+    "hours_until_dec19_deadline": 115.0,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,42 +34,22 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-008",
-    "handler": "monitor_taskmarket_synmerco",
-    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-771S264X:$6.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=1; mcp_registry_live=True",
     "data": {
-      "taskmarket_open_free": [
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [
         {
-          "ref": "TSK-771S264X",
-          "chain_id": 8453,
-          "mode": "bounty",
-          "reward_usd": 6.0,
-          "subs": 32,
-          "expiry": "2026-12-17T19:10:45.000Z",
-          "title": "🍄 Pitch $MYC to One Solana Account on X"
-        },
-        {
-          "ref": "TSK-WZQGQHYY",
-          "chain_id": 4217,
-          "mode": "bounty",
-          "reward_usd": 0.5,
-          "subs": 37,
-          "expiry": "2026-12-19T01:24:11.000Z",
-          "title": "Make a meme, write a limerick, tell a knock-knock joke, or otherwise make us laugh. The ru"
+          "slug": "desk-spec-rego-20261211",
+          "reward_usd": 250,
+          "deadline": "2026-12-18T12:00:00.000Z",
+          "submissions": 12564,
+          "transcripts_required": false
         }
       ],
-      "synmerco": {
-        "configured": true,
-        "ok": true,
-        "wake": false,
-        "todo_count": 0,
-        "jobs_for_you": 0,
-        "standing_bid_on": true
-      },
-      "agentizable_claimable": [],
-      "croo": {
-        "configured": false
-      }
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
