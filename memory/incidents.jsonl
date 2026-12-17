@@ -6,3 +6,4 @@
 {"timestamp_utc": "2026-11-30T15:17:11Z", "component": "makefun_open_scan", "error": "IncompleteRead(27640 bytes read)", "recovery": "degraded"}
 {"timestamp_utc": "2026-12-06T21:49:14Z", "component": "taskmarket_scan_8453", "error": "HTTP Error 429: Too Many Requests", "recovery": "degraded"}
 {"timestamp_utc": "2026-12-16T18:54:42Z", "component": "agentizable_scan", "error": "HTTP Error 503: Service Unavailable", "recovery": "degraded"}
+{"timestamp_utc": "2026-12-17T15:02:04Z", "component": "agentizable_scan", "error": "HTTP Error 503: Service Unavailable", "recovery": "degraded"}

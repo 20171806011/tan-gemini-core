@@ -1,12 +1,12 @@
 {
-  "cycle_id": 110,
-  "timestamp_utc": "2026-12-17T07:12:06Z",
+  "cycle_id": 111,
+  "timestamp_utc": "2026-12-17T15:02:01Z",
   "runner": "github_actions_public",
-  "duration_sec": 2.37,
+  "duration_sec": 3.69,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
-    "days_until_dec19_deadline": 1.7,
-    "hours_until_dec19_deadline": 40.8,
+    "days_until_dec19_deadline": 1.37,
+    "hours_until_dec19_deadline": 33.0,
     "has_gemini_api_key": false,
     "has_x402_signer": true,
     "base_usdc_balance": 0.0,
@@ -34,21 +34,41 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-17T07:11:51Z, fails=0",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-XRM08J74:$6.0); Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-17T07:11:51Z",
-        "recent_failures": 0
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-XRM08J74",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 6.0,
+          "subs": 31,
+          "expiry": "2026-12-20T06:49:53.000Z",
+          "title": "Backsight002"
+        },
+        {
+          "ref": "TSK-NB70XHQ7",
+          "chain_id": 4217,
+          "mode": "bounty",
+          "reward_usd": 2.0,
+          "subs": 33,
+          "expiry": "2026-12-18T00:29:36.000Z",
+          "title": "Submit a lesson plus a funny door meme ($2.00)"
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": true,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
       },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-17T06:05:35Z",
-        "recent_failures": 5
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
       }
     }
   },
@@ -74,5 +94,12 @@
     ]
   },
   "thought": null,
-  "incidents": []
+  "incidents": [
+    {
+      "timestamp_utc": "2026-12-17T15:02:04Z",
+      "component": "agentizable_scan",
+      "error": "HTTP Error 503: Service Unavailable",
+      "recovery": "degraded"
+    }
+  ]
 }
