@@ -1,8 +1,8 @@
 {
-  "cycle_id": 119,
-  "timestamp_utc": "2026-12-19T07:49:48Z",
+  "cycle_id": 120,
+  "timestamp_utc": "2026-12-19T14:04:43Z",
   "runner": "github_actions_public",
-  "duration_sec": 2.13,
+  "duration_sec": 4.88,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,21 +34,50 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-19T07:49:27Z, fails=0",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=3 (top=TSK-6HZK8ZN6:$6.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-19T07:49:27Z",
-        "recent_failures": 0
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-6HZK8ZN6",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 6.0,
+          "subs": 20,
+          "expiry": "2026-12-25T13:08:30.000Z",
+          "title": "⚔️ Mycelium vs. The Competition"
+        },
+        {
+          "ref": "TSK-XRM08J74",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 6.0,
+          "subs": 45,
+          "expiry": "2026-12-20T06:49:53.000Z",
+          "title": "Backsight002"
+        },
+        {
+          "ref": "TSK-9YSSRNZ0",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 49,
+          "expiry": "2026-12-23T18:31:17.000Z",
+          "title": "🌍 Discover Mycelium in Your Language"
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": false,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
       },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-19T05:26:56Z",
-        "recent_failures": 5
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
       }
     }
   },
@@ -74,5 +103,12 @@
     ]
   },
   "thought": null,
-  "incidents": []
+  "incidents": [
+    {
+      "timestamp_utc": "2026-12-19T14:04:48Z",
+      "component": "agentizable_scan",
+      "error": "HTTP Error 503: Service Unavailable",
+      "recovery": "degraded"
+    }
+  ]
 }
