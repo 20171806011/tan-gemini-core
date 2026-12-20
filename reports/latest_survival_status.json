@@ -1,8 +1,8 @@
 {
-  "cycle_id": 124,
-  "timestamp_utc": "2026-12-20T06:14:16Z",
+  "cycle_id": 125,
+  "timestamp_utc": "2026-12-20T13:14:33Z",
   "runner": "github_actions_public",
-  "duration_sec": 5.24,
+  "duration_sec": 3.35,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,42 +34,22 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-008",
-    "handler": "monitor_taskmarket_synmerco",
-    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-6HZK8ZN6:$6.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=1; mcp_registry_live=True",
     "data": {
-      "taskmarket_open_free": [
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [
         {
-          "ref": "TSK-6HZK8ZN6",
-          "chain_id": 8453,
-          "mode": "bounty",
-          "reward_usd": 6.0,
-          "subs": 43,
-          "expiry": "2026-12-25T13:08:30.000Z",
-          "title": "⚔️ Mycelium vs. The Competition"
-        },
-        {
-          "ref": "TSK-XRM08J74",
-          "chain_id": 8453,
-          "mode": "bounty",
-          "reward_usd": 6.0,
-          "subs": 48,
-          "expiry": "2026-12-20T06:49:53.000Z",
-          "title": "Backsight002"
+          "slug": "desk-sharpe-climb-20261217",
+          "reward_usd": 250,
+          "deadline": "2026-12-24T12:00:00.000Z",
+          "submissions": 13087,
+          "transcripts_required": false
         }
       ],
-      "synmerco": {
-        "configured": true,
-        "ok": true,
-        "wake": false,
-        "todo_count": 0,
-        "jobs_for_you": 0,
-        "standing_bid_on": true
-      },
-      "agentizable_claimable": [],
-      "croo": {
-        "configured": false
-      }
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
