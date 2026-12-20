@@ -1,8 +1,8 @@
 {
-  "cycle_id": 122,
-  "timestamp_utc": "2026-12-19T22:04:28Z",
+  "cycle_id": 123,
+  "timestamp_utc": "2026-12-20T00:53:39Z",
   "runner": "github_actions_public",
-  "duration_sec": 2.08,
+  "duration_sec": 1.21,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,22 +34,13 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-19T22:03:49Z, fails=0",
+    "id": "S-002",
+    "handler": "audit_gemini_fuel_rails",
+    "summary": "Gemini rails: native_key=False, x402_blockrun=live_402_ready ($0.002/call)",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-19T22:03:49Z",
-        "recent_failures": 0
-      },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-19T21:28:11Z",
-        "recent_failures": 5
-      }
+      "native_gemini_api_key_present": false,
+      "blockrun_x402_gemini_status": "live_402_ready",
+      "blockrun_gemini_3_8_flash_usdc": 0.002
     }
   },
   "brain_meta": {
