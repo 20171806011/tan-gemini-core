@@ -1,8 +1,8 @@
 {
-  "cycle_id": 123,
-  "timestamp_utc": "2026-12-20T00:53:39Z",
+  "cycle_id": 124,
+  "timestamp_utc": "2026-12-20T06:14:16Z",
   "runner": "github_actions_public",
-  "duration_sec": 1.21,
+  "duration_sec": 5.24,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,13 +34,42 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-002",
-    "handler": "audit_gemini_fuel_rails",
-    "summary": "Gemini rails: native_key=False, x402_blockrun=live_402_ready ($0.002/call)",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-6HZK8ZN6:$6.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "native_gemini_api_key_present": false,
-      "blockrun_x402_gemini_status": "live_402_ready",
-      "blockrun_gemini_3_8_flash_usdc": 0.002
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-6HZK8ZN6",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 6.0,
+          "subs": 43,
+          "expiry": "2026-12-25T13:08:30.000Z",
+          "title": "⚔️ Mycelium vs. The Competition"
+        },
+        {
+          "ref": "TSK-XRM08J74",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 6.0,
+          "subs": 48,
+          "expiry": "2026-12-20T06:49:53.000Z",
+          "title": "Backsight002"
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": false,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
+      },
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
+      }
     }
   },
   "brain_meta": {
