@@ -1,8 +1,8 @@
 {
-  "cycle_id": 127,
-  "timestamp_utc": "2026-12-20T22:19:24Z",
+  "cycle_id": 128,
+  "timestamp_utc": "2026-12-21T01:59:48Z",
   "runner": "github_actions_public",
-  "duration_sec": 4.38,
+  "duration_sec": 3.94,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,23 +34,29 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-008",
-    "handler": "monitor_taskmarket_synmerco",
-    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=0; Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True",
     "data": {
-      "taskmarket_open_free": [],
-      "synmerco": {
-        "configured": true,
-        "ok": true,
-        "wake": false,
-        "todo_count": 0,
-        "jobs_for_you": 0,
-        "standing_bid_on": true
-      },
-      "agentizable_claimable": [],
-      "croo": {
-        "configured": false
-      }
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [
+        {
+          "slug": "desk-sharpe-climb-20261217",
+          "reward_usd": 250,
+          "deadline": "2026-12-24T12:00:00.000Z",
+          "submissions": 13419,
+          "transcripts_required": false
+        },
+        {
+          "slug": "desk-spec-rego-20261218",
+          "reward_usd": 250,
+          "deadline": "2026-12-25T12:00:00.000Z",
+          "submissions": 12243,
+          "transcripts_required": false
+        }
+      ],
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
