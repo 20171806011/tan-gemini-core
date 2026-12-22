@@ -1,8 +1,8 @@
 {
-  "cycle_id": 132,
-  "timestamp_utc": "2026-12-22T08:47:32Z",
+  "cycle_id": 133,
+  "timestamp_utc": "2026-12-22T16:41:27Z",
   "runner": "github_actions_public",
-  "duration_sec": 2.18,
+  "duration_sec": 10.85,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,22 +34,29 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-22T08:47:02Z, fails=0",
+    "id": "S-007",
+    "handler": "monitor_makefun_bounties",
+    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-22T08:47:02Z",
-        "recent_failures": 0
-      },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-22T00:47:39Z",
-        "recent_failures": 5
-      }
+      "active_competition": "site-generator-speed-01-run-20261122",
+      "our_entry": {},
+      "open_free_zero_transcript_bounties": [
+        {
+          "slug": "desk-sharpe-climb-20261217",
+          "reward_usd": 250,
+          "deadline": "2026-12-24T12:00:00.000Z",
+          "submissions": 14527,
+          "transcripts_required": false
+        },
+        {
+          "slug": "desk-spec-rego-20261218",
+          "reward_usd": 250,
+          "deadline": "2026-12-25T12:00:00.000Z",
+          "submissions": 13376,
+          "transcripts_required": false
+        }
+      ],
+      "mcp_registry_live": true
     }
   },
   "brain_meta": {
