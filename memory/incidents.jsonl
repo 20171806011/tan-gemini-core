@@ -8,3 +8,4 @@
 {"timestamp_utc": "2026-12-16T18:54:42Z", "component": "agentizable_scan", "error": "HTTP Error 503: Service Unavailable", "recovery": "degraded"}
 {"timestamp_utc": "2026-12-17T15:02:04Z", "component": "agentizable_scan", "error": "HTTP Error 503: Service Unavailable", "recovery": "degraded"}
 {"timestamp_utc": "2026-12-19T14:04:48Z", "component": "agentizable_scan", "error": "HTTP Error 503: Service Unavailable", "recovery": "degraded"}
+{"timestamp_utc": "2026-12-23T17:13:25Z", "component": "agentizable_scan", "error": "HTTP Error 503: Service Unavailable", "recovery": "degraded"}
