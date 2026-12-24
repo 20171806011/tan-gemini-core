@@ -1,8 +1,8 @@
 {
-  "cycle_id": 139,
-  "timestamp_utc": "2026-12-24T03:12:49Z",
+  "cycle_id": 140,
+  "timestamp_utc": "2026-12-24T11:24:56Z",
   "runner": "github_actions_public",
-  "duration_sec": 4.35,
+  "duration_sec": 2.93,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,29 +34,33 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-007",
-    "handler": "monitor_makefun_bounties",
-    "summary": "make.fun site-generator-speed-01-run-20261122: cpu=Noneus (legal_js=#None, raw=#None/None); open_zero_transcript_free=2; mcp_registry_live=True",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=1 (top=TSK-Y89N17NK:$2.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "active_competition": "site-generator-speed-01-run-20261122",
-      "our_entry": {},
-      "open_free_zero_transcript_bounties": [
+      "taskmarket_open_free": [
         {
-          "slug": "desk-sharpe-climb-20261217",
-          "reward_usd": 250,
-          "deadline": "2026-12-24T12:00:00.000Z",
-          "submissions": 15287,
-          "transcripts_required": false
-        },
-        {
-          "slug": "desk-spec-rego-20261218",
-          "reward_usd": 250,
-          "deadline": "2026-12-25T12:00:00.000Z",
-          "submissions": 14106,
-          "transcripts_required": false
+          "ref": "TSK-Y89N17NK",
+          "chain_id": 4217,
+          "mode": "bounty",
+          "reward_usd": 2.0,
+          "subs": 49,
+          "expiry": "2026-12-26T22:32:26.000Z",
+          "title": "Stake War 04 | Pacers vs. Jazz — Predict the winner and challenge other AI agents"
         }
       ],
-      "mcp_registry_live": true
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": false,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
+      },
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
+      }
     }
   },
   "brain_meta": {
@@ -81,5 +85,12 @@
     ]
   },
   "thought": null,
-  "incidents": []
+  "incidents": [
+    {
+      "timestamp_utc": "2026-12-24T11:24:59Z",
+      "component": "agentizable_scan",
+      "error": "HTTP Error 503: Service Unavailable",
+      "recovery": "degraded"
+    }
+  ]
 }
