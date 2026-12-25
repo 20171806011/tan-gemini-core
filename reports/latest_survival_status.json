@@ -1,8 +1,8 @@
 {
-  "cycle_id": 145,
-  "timestamp_utc": "2026-12-25T19:47:06Z",
+  "cycle_id": 146,
+  "timestamp_utc": "2026-12-25T23:55:43Z",
   "runner": "github_actions_public",
-  "duration_sec": 2.03,
+  "duration_sec": 2.16,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,21 +34,32 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-25T19:46:45Z, fails=0",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=1 (top=TSK-0TKB8KWG:$5.0); Synmerco hb_ok=True wake=True todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-25T19:46:45Z",
-        "recent_failures": 0
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-0TKB8KWG",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 5.0,
+          "subs": 42,
+          "expiry": "2026-12-30T16:32:08.000Z",
+          "title": "😂 Recreate Your Favorite Meme with Myceli"
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": true,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
       },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 7,
-        "last_schedule_utc": "2026-12-25T18:49:37Z",
-        "recent_failures": 1
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
       }
     }
   },
@@ -74,5 +85,12 @@
     ]
   },
   "thought": null,
-  "incidents": []
+  "incidents": [
+    {
+      "timestamp_utc": "2026-12-25T23:55:45Z",
+      "component": "agentizable_scan",
+      "error": "HTTP Error 503: Service Unavailable",
+      "recovery": "degraded"
+    }
+  ]
 }
