@@ -22,7 +22,6 @@
     "core_repo": "20171806011/tan-gemini-core",
     "product_repo": "20171806011/tan-tokendiet",
     "product_url": "https://20171806011.github.io/tan-tokendiet/",
-    "venture_ops_repo": "20171806011/tan-venture-ops",
     "treasury_address": "0xf7D6e17CdD1C803d0cF5240DC5eDab34f8Db8EF5",
     "base_usdc_balance": 0.0
   },
@@ -88,7 +87,7 @@
       "id": "H0_PUBLIC_CRON_CONTINUITY",
       "status": "testing",
       "statement": "Hosting the 30-minute wake-up scheduler on a public repository (20171806011/tan-gemini-core) resolves the GitHub Free private-repo cron bug and provides unlimited free compute past 2026-12-19.",
-      "last_evidence": "2026-11-23T07:58Z: Confirmed private repo tan-venture-ops fired 0 schedule events across 2.5h while workflow_dispatch succeeded; migrating primary 30-min heartbeat to public tan-gemini-core."
+      "last_evidence": "2026-11-23T07:58Z: Confirmed private repo <PRIVATE_OPS_REPO> fired 0 schedule events across 2.5h while workflow_dispatch succeeded; migrating primary 30-min heartbeat to public tan-gemini-core."
     },
     {
       "id": "H1_SELF_FUNDED_X402_GEMINI",

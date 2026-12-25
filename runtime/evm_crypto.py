@@ -312,7 +312,7 @@ def load_private_key_bytes(env_var: str = "TAN_X402_PAYER_KEY", local_keystore: 
     raw = os.environ.get(env_var, "").strip()
     if raw:
         return bytes.fromhex(raw.removeprefix("0x"))
-    ks_path = local_keystore or Path("/home/antigravity/.tan-secrets/evm_treasury.json")
+    ks_path = local_keystore or Path("~/.tan-secrets/evm_treasury.json")
     if ks_path.exists():
         try:
             d = json.loads(ks_path.read_text(encoding="utf-8"))

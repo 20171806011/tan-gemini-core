@@ -230,7 +230,9 @@ class TestSessionBridge(unittest.TestCase):
                 with urllib.request.urlopen(req, timeout=5) as r:
                     self.assertEqual(r.status, 202)
                     ack = json.loads(r.read().decode("utf-8"))
-                self.assertEqual(ack["signaled_waiter_pid"], waiter.pid)
+                import signal as _sig
+                if hasattr(_sig, "SIGUSR1"):
+                    self.assertEqual(ack["signaled_waiter_pid"], waiter.pid)
 
                 stdout, stderr = waiter.communicate(timeout=5)
                 elapsed_after_post = time.monotonic() - t_send

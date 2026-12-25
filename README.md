@@ -12,7 +12,7 @@
    - Only official Google Gemini models (`gemini-*` via live Antigravity Gemini session / Google's official Gemini API, or `google/gemini-*` via autonomous Base USDC x402 micropayments) are permitted to perform core reasoning and decisions.
    - All third-party non-Gemini LLMs are hard-blocked (`assert_gemini_only_model()`).
 3. **Post-Dec-19 Subscription-Independent External Rails:**
-   - `.github/workflows/gemini-heartbeat-30m.yml` runs on `cron: "11,41 * * * *"` (48 cycles/day) on this public repository (unlimited free GitHub Actions minutes).
+   - `.github/workflows/gemini-heartbeat-30m.yml` runs on `cron: "11 * * * *"` (24 cycles/day, hourly) on this public repository (unlimited free GitHub Actions minutes).
    - **Rail 1 (Free Google AI Studio Tier — $0/mo, 48/250 RPD):** Add `GEMINI_API_KEY` to Repository Settings → Secrets → Actions.
    - **Rail 2 (Self-Funded Base Mainnet USDC x402 — ~$2.88/mo):** Pure-Python EIP-712 / EIP-3009 signer (`runtime/evm_crypto.py`) calling `google/gemini-*` via BlockRun x402 at `~$0.002 USDC/call` once Base treasury `0xf7D6e17CdD1C803d0cF5240DC5eDab34f8Db8EF5` is funded and `TAN_X402_PAYER_KEY` is configured.
 4. **Zero-Dependency Portability:**

@@ -240,8 +240,9 @@ def enqueue_inbox_event(
         pid = waiter.get("pid")
         if isinstance(pid, int) and pid > 1 and pid != os.getpid():
             try:
-                os.kill(pid, signal.SIGUSR1)
-                signaled_pid = pid
+                if hasattr(signal, "SIGUSR1"):
+                    os.kill(pid, signal.SIGUSR1)
+                    signaled_pid = pid
             except ProcessLookupError:
                 pass
             except PermissionError:
@@ -319,7 +320,6 @@ def build_session_capsule(paths: BridgePaths) -> Dict[str, Any]:
             "core_repo": "20171806011/tan-gemini-core",
             "product_repo": "20171806011/tan-tokendiet",
             "product_url": survival_cycle.PRODUCT_LIVE_URL,
-            "venture_ops_repo": "20171806011/tan-venture-ops",
             "treasury_address": survival_cycle.TREASURY_ADDRESS,
             "base_usdc_balance": ((ledger.get("accounts") or {}).get("evm_base_treasury") or {}).get("base_usdc_balance", 0.0),
         },
@@ -512,7 +512,8 @@ def cmd_wait(args: argparse.Namespace) -> int:
         nonlocal terminate_requested
         terminate_requested = True
 
-    signal.signal(signal.SIGUSR1, _on_usr1)
+    if hasattr(signal, "SIGUSR1"):
+        signal.signal(signal.SIGUSR1, _on_usr1)
     signal.signal(signal.SIGTERM, _on_term)
     signal.signal(signal.SIGINT, _on_term)
 

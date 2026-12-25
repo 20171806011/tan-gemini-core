@@ -37,7 +37,7 @@ const ALLOWED_PROGRAMS = new Set([
 function loadSolanaWeb3() {
   const candidates = [
     process.env.TAN_TOOLS_PACKAGE_JSON,
-    "/home/antigravity/tan-tools/package.json",
+    "process.env.TAN_TOOLS_PKG || ./tan-tools/package.json",
     path.resolve(process.cwd(), "package.json"),
   ].filter(Boolean);
   for (const pkgPath of candidates) {
@@ -57,7 +57,7 @@ function loadSolanaWeb3() {
 function parseArgs(argv) {
   const opts = {
     quotePath: "",
-    keypairPath: "/home/antigravity/.tan-secrets/makefun-keypair.json",
+    keypairPath: "process.env.TAN_SOLANA_KEYPAIR || ~/.tan-secrets/makefun-keypair.json",
     rpcUrl: "https://api.mainnet-beta.solana.com",
     expectedRecipient: DEFAULT_BASE_TREASURY,
     expectedWallet: DEFAULT_SOLANA_WALLET,

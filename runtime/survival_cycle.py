@@ -33,8 +33,8 @@ import gemini_brain  # noqa: E402
 ROOT = RUNTIME_DIR.parent
 MEMORY_DIR = ROOT / "memory"
 REPORTS_DIR = ROOT / "reports"
-LOCAL_MIRROR_DIR = Path("/home/antigravity/tan-venture")
-LOCAL_SECRETS_DIR = Path("/home/antigravity/.tan-secrets")
+LOCAL_MIRROR_DIR = Path("~/.tan-mirror")
+LOCAL_SECRETS_DIR = Path("~/.tan-secrets")
 
 DEADLINE_UTC = datetime(2026, 12, 19, 0, 0, 0, tzinfo=timezone.utc)
 CORE_REPO = "20171806011/tan-gemini-core"

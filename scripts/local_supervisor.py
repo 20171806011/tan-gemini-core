@@ -15,8 +15,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RUNTIME_DIR = Path("/home/antigravity/tan-venture/runtime")
-LOG_DIR = Path("/home/antigravity/tan-venture/logs")
+RUNTIME_DIR = Path("~/.tan-mirror/runtime")
+LOG_DIR = Path("~/.tan-mirror/logs")
 LOCK_FILE = RUNTIME_DIR / "gemini_core_supervisor.lock"
 PID_FILE = RUNTIME_DIR / "gemini_core_supervisor.pid"
 HEARTBEAT_FILE = RUNTIME_DIR / "gemini_core_heartbeat.json"

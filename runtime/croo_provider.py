@@ -6,7 +6,7 @@ WebSocket + periodic HTTP polling fallback, fulfills incoming paid orders
 using real deterministic analyzers and live public RPC/HTTP probes, and logs
 receipts to memory/croo_orders.jsonl.
 
-Secrets are loaded strictly from /home/antigravity/.tan-secrets/croo_agents.json
+Secrets are loaded strictly from ~/.tan-secrets/croo_agents.json
 (chmod 0600) and are never printed or logged.
 """
 
@@ -42,8 +42,8 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 logging.getLogger("httpcore").setLevel(logging.WARNING)
 log = logging.getLogger("tan.croo")
 
-SECRETS_PATH = Path("/home/antigravity/.tan-secrets/croo_agents.json")
-CORE_ROOT = Path("/home/antigravity/20171806011/tan-gemini-core")
+SECRETS_PATH = Path("~/.tan-secrets/croo_agents.json")
+CORE_ROOT = Path("~/20171806011/tan-gemini-core")
 ORDER_LOG_PATH = CORE_ROOT / "memory" / "croo_orders.jsonl"
 
 CROO_API_URL = "https://api.croo.network"

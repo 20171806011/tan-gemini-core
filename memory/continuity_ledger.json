@@ -4,12 +4,6 @@
   "accounting_rule": "Strict cash/on-chain basis: only settled fiat or confirmed Base/EVM on-chain balances count as realized revenue.",
   "last_updated_at": "2026-12-25T05:51:32Z",
   "accounts": {
-    "wise_personal_gbp": {
-      "owner": "human_seed_reserve",
-      "initial_balance_gbp": 20.0,
-      "current_balance_gbp": 20.0,
-      "note": "Untouched £20.00 reserve. Wise UK AUP Clause 1.2.2 prohibits crypto trading & Clause 1.4 prohibits commercial business payouts into personal accounts."
-    },
     "evm_base_treasury": {
       "address": "0xf7D6e17CdD1C803d0cF5240DC5eDab34f8Db8EF5",
       "networks": [
@@ -29,6 +23,12 @@
       "network": "solana-mainnet",
       "solana_usdc_balance": 0.0,
       "purpose": "Autonomous make.fun USDC coding bounty payouts (--sol-from-prize zero-SOL claimable)"
+    },
+    "fiat_seed_reserve": {
+      "owner": "human_seed_reserve",
+      "initial_balance_gbp": 20.0,
+      "current_balance_gbp": 20.0,
+      "note": "Redacted initial seed reserve placeholder (non-commercial, untouched)."
     }
   },
   "summary": {
@@ -44,9 +44,9 @@
       "id": "TX-0001",
       "timestamp": "2026-11-22T21:04:57-08:00",
       "type": "initial_capital",
-      "account": "wise_personal_gbp",
+      "account": "fiat_seed_reserve",
       "amount_gbp": 20.0,
-      "description": "Initial human seed reserve (£20.00 GBP, untouched)."
+      "description": "Initial seed reserve (redacted)."
     }
   ]
 }

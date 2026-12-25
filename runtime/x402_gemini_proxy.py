@@ -44,7 +44,7 @@ from runtime.evm_crypto import (  # noqa: E402
 )
 
 BLOCKRUN_BASE_URL = "https://blockrun.ai/api/v1"
-DEFAULT_SECRETS_PATH = Path("/home/antigravity/.tan-secrets/evm_treasury.json")
+DEFAULT_SECRETS_PATH = Path("~/.tan-secrets/evm_treasury.json")
 DEFAULT_SPEND_LOG = REPO_ROOT / "memory" / "x402_spend_log.jsonl"
 ALLOWED_MODEL_PREFIXES = ("google/gemini-", "google/nano-banana")
 

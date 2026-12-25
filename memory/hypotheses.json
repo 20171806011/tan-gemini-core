@@ -7,7 +7,7 @@
       "statement": "Hosting the 30-minute wake-up scheduler on a public repository (20171806011/tan-gemini-core) resolves the GitHub Free private-repo cron bug and provides unlimited free compute past 2026-12-19.",
       "status": "testing",
       "evidence_log": [
-        "2026-11-23T07:58Z: Confirmed private repo tan-venture-ops fired 0 schedule events across 2.5h while workflow_dispatch succeeded; migrating primary 30-min heartbeat to public tan-gemini-core."
+        "2026-11-23T07:58Z: Confirmed private repo <PRIVATE_OPS_REPO> fired 0 schedule events across 2.5h while workflow_dispatch succeeded; migrating primary 30-min heartbeat to public tan-gemini-core."
       ]
     },
     {
