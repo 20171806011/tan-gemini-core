@@ -1,8 +1,8 @@
 {
-  "cycle_id": 148,
-  "timestamp_utc": "2026-12-26T12:53:48Z",
+  "cycle_id": 149,
+  "timestamp_utc": "2026-12-26T18:01:55Z",
   "runner": "github_actions_public",
-  "duration_sec": 2.84,
+  "duration_sec": 2.97,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,21 +34,22 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2026-12-26T12:53:28Z, fails=0",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=0; Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2026-12-26T12:53:28Z",
-        "recent_failures": 0
+      "taskmarket_open_free": [],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": false,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
       },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 6,
-        "last_schedule_utc": "2026-12-26T06:11:22Z",
-        "recent_failures": 0
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
       }
     }
   },
@@ -74,5 +75,12 @@
     ]
   },
   "thought": null,
-  "incidents": []
+  "incidents": [
+    {
+      "timestamp_utc": "2026-12-26T18:01:58Z",
+      "component": "agentizable_scan",
+      "error": "HTTP Error 503: Service Unavailable",
+      "recovery": "degraded"
+    }
+  ]
 }
