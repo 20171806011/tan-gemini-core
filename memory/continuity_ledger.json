@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "project_name": "TAN Gemini Autonomous Continuity Core",
   "accounting_rule": "Strict cash/on-chain basis: only settled fiat or confirmed Base/EVM on-chain balances count as realized revenue.",
-  "last_updated_at": "2026-12-26T05:44:27Z",
+  "last_updated_at": "2026-12-26T12:53:48Z",
   "accounts": {
     "evm_base_treasury": {
       "address": "0xf7D6e17CdD1C803d0cF5240DC5eDab34f8Db8EF5",
@@ -16,7 +16,7 @@
       "status": "live_receiving_and_x402_ready",
       "base_usdc_balance": 0.0,
       "base_eth_balance": 0.0,
-      "last_reconciled_utc": "2026-12-26T05:44:27Z"
+      "last_reconciled_utc": "2026-12-26T12:53:48Z"
     },
     "solana_makefun_treasury": {
       "address": "GJhyghToEGupadoHbPVZyXMzreQb5wHSy4AvavvraRbU",
