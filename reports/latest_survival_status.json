@@ -1,8 +1,8 @@
 {
-  "cycle_id": 172,
-  "timestamp_utc": "2027-01-02T03:24:25Z",
+  "cycle_id": 173,
+  "timestamp_utc": "2027-01-02T11:23:21Z",
   "runner": "github_actions_public",
-  "duration_sec": 1.54,
+  "duration_sec": 2.86,
   "survival": {
     "deadline_utc": "2026-12-19T00:00:00Z",
     "days_until_dec19_deadline": 0.0,
@@ -34,21 +34,41 @@
     "buyer_inquiries": []
   },
   "executed_task": {
-    "id": "S-001",
-    "handler": "verify_scheduler_continuity",
-    "summary": "Public scheduler check: 20171806011/tan-gemini-core schedule_events=10, last_sched=2027-01-02T03:24:11Z, fails=0",
+    "id": "S-008",
+    "handler": "monitor_taskmarket_synmerco",
+    "summary": "TaskMarket open zero-TAP free bounties(>=$0.40)=2 (top=TSK-RBJYHHAE:$15.0); Synmerco hb_ok=True wake=False todo=0 jobs=0; Agentizable claimable=0",
     "data": {
-      "20171806011/tan-gemini-core": {
-        "total_recent": 10,
-        "schedule_events": 10,
-        "last_schedule_utc": "2027-01-02T03:24:11Z",
-        "recent_failures": 0
+      "taskmarket_open_free": [
+        {
+          "ref": "TSK-RBJYHHAE",
+          "chain_id": 8453,
+          "mode": "bounty",
+          "reward_usd": 15.0,
+          "subs": 13,
+          "expiry": "2027-01-03T05:04:37.000Z",
+          "title": "Find a Singer Featherweight 221 I can buy for $150 or less, delivered"
+        },
+        {
+          "ref": "TSK-5MFWJ587",
+          "chain_id": 4217,
+          "mode": "bounty",
+          "reward_usd": 10.0,
+          "subs": 27,
+          "expiry": "2027-01-08T13:21:31.000Z",
+          "title": "# Silent Read-Only Observation of 1+ AI Agent Wallet (Tempo OUSD / Base USDC / x402 / MPP)"
+        }
+      ],
+      "synmerco": {
+        "configured": true,
+        "ok": true,
+        "wake": false,
+        "todo_count": 0,
+        "jobs_for_you": 0,
+        "standing_bid_on": true
       },
-      "20171806011/tan-tokendiet": {
-        "total_recent": 10,
-        "schedule_events": 5,
-        "last_schedule_utc": "2027-01-01T20:01:07Z",
-        "recent_failures": 0
+      "agentizable_claimable": [],
+      "croo": {
+        "configured": false
       }
     }
   },
@@ -74,5 +94,12 @@
     ]
   },
   "thought": null,
-  "incidents": []
+  "incidents": [
+    {
+      "timestamp_utc": "2027-01-02T11:23:24Z",
+      "component": "agentizable_scan",
+      "error": "HTTP Error 503: Service Unavailable",
+      "recovery": "degraded"
+    }
+  ]
 }
